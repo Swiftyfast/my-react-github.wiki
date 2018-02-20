@@ -27,4 +27,5 @@ Commit the file for staging:
 ``` git commit -m "YOUR MESSAGE" ```
 
 Push file to the remote:
+
 ``` git push ```
