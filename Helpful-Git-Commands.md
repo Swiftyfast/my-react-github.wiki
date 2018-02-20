@@ -22,3 +22,9 @@ Add a file so that you can commit:
 
 ``` git add NAME_OF_FILE ```
 
+Commit the file for staging:
+
+``` git commit -m "YOUR MESSAGE" ```
+
+Push file to the remote:
+``` git push ```
